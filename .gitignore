@@ -1,0 +1,5 @@
+glpi.conf
+routeur.conf
+venv/
+surveillance.log
+__pycache__/
